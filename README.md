@@ -22,7 +22,7 @@ def dic():
 
 ### 2. 准备源文件结构
 
-```
+```plain
 [name]/report_[color].txt
 [name]/subfolder/data_[name].txt
 ```
@@ -35,7 +35,7 @@ python generate.py [name] target config.py
 
 ### 4. 生成结果
 
-```
+```plain
 target/0/report_red.txt
 target/0/subfolder/data_0.txt
 target/1/report_blue.txt
